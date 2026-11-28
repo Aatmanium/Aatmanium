@@ -9,7 +9,7 @@ Hi, I'm **Aatman**. Through my working-student and internship experience, I've b
 I developed an **AI-powered Economic and Supply Chain Risk Intelligence platform** that brings together **110+ economic and market data series** and **457,000+ data points** from various APIs.
 
 - Automated API-driven ingestion and ETL using Microsoft Fabric's **Bronze–Silver–Gold architecture**.
-- Built **AI-ready SQL views and Fabric Data Agents** for natural-language querying, cross-country comparisons, economic trends, and energy-market monitoring.
+- Built **AI-ready SQL views, Semantic Models and Fabric Data Agents** for natural-language querying, cross-country comparisons, economic trends, and energy-market monitoring.
 - Integrated **MCP with Microsoft Copilot Studio agents** to connect structured economic data with conversational analytical workflows.
 - Enabled analysis supporting **supply chain risk monitoring and procurement decisions**.
 
