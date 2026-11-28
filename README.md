@@ -1,6 +1,17 @@
 ![Aatman Sabhaya — Data, Intelligence and AI powered Systems](assets/banner-motion.gif)
 
-Hi, I'm **Aatman**. I'm a student exploring machine learning, software development, and IoT through practical projects. I enjoy understanding how the pieces fit together—from data and application logic to circuits and physical signals.
+Hi, I'm **Aatman**. Through my working-student and internship experience, I've built data pipelines and AI-powered economic intelligence workflows with Microsoft Fabric, MCP, and Copilot Studio. Alongside this work, I explore machine learning, application development, and IoT through practical projects.
+
+### Featured industry work
+
+![Economic and Supply Chain Risk Intelligence: 110+ data series and 457,000+ data points with Microsoft Fabric, MCP, and Copilot Studio](assets/industry.svg)
+
+I developed an **AI-powered Economic and Supply Chain Risk Intelligence platform** that brings together **110+ economic and market data series** and **457,000+ data points** from various APIs.
+
+- Automated API-driven ingestion and ETL using Microsoft Fabric's **Bronze–Silver–Gold architecture**.
+- Built **AI-ready SQL views and Fabric Data Agents** for natural-language querying, cross-country comparisons, economic trends, and energy-market monitoring.
+- Integrated **MCP with Microsoft Copilot Studio agents** to connect structured economic data with conversational analytical workflows.
+- Enabled analysis supporting **supply chain risk monitoring and procurement decisions**.
 
 ### Selected projects
 
@@ -21,18 +32,22 @@ UniLend and Li-Fi were university team projects. Their repositories document the
 
 ### Tools I've worked with
 
-| AI & data | Applications | Connected devices |
-| :--- | :--- | :--- |
-| Python · NLP · TF-IDF · Clustering | C# · ASP.NET Core · SQLite · JavaScript | Arduino Uno · C/C++ · I2C LCD |
+| Area | Tools and methods |
+| :--- | :--- |
+| Data engineering | Microsoft Fabric · SQL · API ingestion · ETL · Bronze–Silver–Gold architecture |
+| AI workflows | Fabric Data Agents · MCP · Microsoft Copilot Studio |
+| Agentic AI | Fabric Data Agents · Agent orchestration · Copilot Studio agents |
+| Machine learning | Python · NLP · TF-IDF · Clustering |
+| Applications | C# · ASP.NET Core · SQLite · JavaScript |
+| Connected devices | Arduino Uno · C/C++ · I2C LCD |
 
-### Next on my roadmap
+## Next on my roadmap
 
 **Retrieval-augmented generation (RAG)** — a planned project exploring answers grounded in retrieved documents.
-
-**Agentic AI** — a planned project exploring how AI systems use tools to complete multi-step tasks.
 
 I'll add project repositories and demos here as that work takes shape.
 
 ---
 
 <sub>Learning through practical projects, documented experiments, and collaboration.</sub>
+
