@@ -1,4 +1,4 @@
-![Aatman Sabhaya — Data, Intelligence & Systems](assets/banner.svg)
+![Aatman Sabhaya — Data, Intelligence and AI powered Systems](assets/banner-motion.gif)
 
 Hi, I'm **Aatman**. I'm a student exploring machine learning, software development, and IoT through practical projects. I enjoy understanding how the pieces fit together—from data and application logic to circuits and physical signals.
 
