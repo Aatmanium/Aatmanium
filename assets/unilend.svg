@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="570" height="212" viewBox="0 0 570 212" role="img"><defs></defs>
+  <rect x="1" y="1" width="568" height="210" rx="16" fill="#0B1422" stroke="#25384B"/>
+  <text x="26" y="34" font-family="Segoe UI,Arial,sans-serif" font-size="12" fill="#7AE7C7" font-weight="600">01</text>
+  <text x="55" y="34" font-family="Segoe UI,Arial,sans-serif" font-size="11" fill="#A9BED0" letter-spacing="1.4">APPLICATION ENGINEERING</text>
+  <text x="26" y="86" font-family="Segoe UI,Arial,sans-serif" font-size="29" fill="#F4F8FC" font-weight="600" letter-spacing="-.5">UniLend</text>
+  <text x="26" y="119" font-family="Segoe UI,Arial,sans-serif" font-size="17" fill="#A9BED0" >A university equipment lending portal.</text>
+  <path d="M26 147H544" stroke="#25384B"/>
+  <text x="26" y="179" font-family="Segoe UI,Arial,sans-serif" font-size="14" fill="#7AE7C7" >.NET 10 / SQLite / JavaScript</text>
+  <text x="523" y="181" font-family="Segoe UI,Arial,sans-serif" font-size="25" fill="#7AE7C7" >↗</text>
+  <g transform="translate(483 49)" stroke="#7AE7C7" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="0" y="0" width="33" height="27" rx="4"/><path d="M0 8H33M9 14V21M16 14H26M16 20H26"/></g>
+ </svg>
